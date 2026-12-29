@@ -1,0 +1,96 @@
+{
+  "posts": [
+    {
+      "slug": "rag-systems-beyond-naive-chunking",
+      "title": "Building RAG Systems Beyond Naive Chunking",
+      "excerpt": "Practical lessons on hybrid retrieval, semantic chunk boundaries, reranking, and evaluation metrics that actually move answer quality in production.",
+      "date": "2026-12-14",
+      "readTime": "6 min read",
+      "category": "RAG & Retrieval",
+      "featured": true,
+      "sections": [
+        {
+          "heading": "Why naive fixed-size chunking breaks down",
+          "body": "Splitting PDFs strictly every 500 tokens frequently cuts tables, code blocks, and definitions right in half. In production Q&A systems, retrieval errors account for more bad answers than LLM hallucinations themselves."
+        },
+        {
+          "heading": "Structure-aware chunking + metadata",
+          "body": "Parse headings, tables, and page boundaries before embedding. Store source title, section path, and page number alongside every chunk so citations remain exact and filterable."
+        },
+        {
+          "heading": "Pair dense vectors with BM25 and reranking",
+          "body": "Semantic embeddings miss exact identifiers like error codes or invoice IDs. Combining BM25 keyword retrieval with vector search and a lightweight cross-encoder reranker consistently improves top-5 precision while keeping latency predictable."
+        },
+        {
+          "heading": "Measure before tweaking prompts",
+          "body": "Maintain a golden set of 30–50 real user questions with expected source pages. Track hit rate, faithfulness, and latency on every pipeline change so improvements stay grounded in evidence."
+        }
+      ]
+    },
+    {
+      "slug": "designing-reliable-multi-agent-workflows",
+      "title": "Designing Reliable Multi-Agent Workflows",
+      "excerpt": "When to use a single prompt, a deterministic workflow, or collaborating autonomous agents—and how to keep token costs and failure modes under control.",
+      "date": "2026-11-28",
+      "readTime": "5 min read",
+      "category": "Multi-Agent AI",
+      "featured": true,
+      "sections": [
+        {
+          "heading": "Start deterministic before going autonomous",
+          "body": "Most business automations are predictable graphs. Reserve autonomous agent loops only for open-ended reasoning steps where the exact tool sequence cannot be known ahead of time."
+        },
+        {
+          "heading": "Give each agent a narrow contract",
+          "body": "An agent with three clear tools and a typed JSON output schema outperforms a generalist agent handed twenty overlapping functions. Strict schemas make handoffs debuggable and testable."
+        },
+        {
+          "heading": "Add budgets and human checkpoints",
+          "body": "Always cap max iterations, log every tool call with latency and token count, and pause for human approval before destructive actions such as sending emails or modifying live records."
+        }
+      ]
+    },
+    {
+      "slug": "shipping-fastapi-ai-backends",
+      "title": "Shipping FastAPI Backends for AI Products",
+      "excerpt": "Patterns for streaming LLM tokens, caching repeated embeddings, isolating retries, and deploying clean containerized services.",
+      "date": "2026-10-19",
+      "readTime": "4 min read",
+      "category": "Engineering",
+      "featured": true,
+      "sections": [
+        {
+          "heading": "Stream early to cut perceived latency",
+          "body": "Users abandon slow spinners long before they finish reading a 400-token response. Server-Sent Events in FastAPI let you push status hints (retrieving docs, drafting answer) followed by live tokens."
+        },
+        {
+          "heading": "Validate inputs and cache embeddings",
+          "body": "Use Pydantic models at every boundary and hash query/document text before calling embedding APIs. Even a simple Redis or in-memory cache dramatically lowers cost during active testing."
+        },
+        {
+          "heading": "Design graceful fallbacks",
+          "body": "External model APIs will occasionally rate-limit or time out. Wrap calls with bounded exponential backoff, fallback models, and clear user-facing retry states."
+        }
+      ]
+    },
+    {
+      "slug": "clean-frontend-architecture-for-ai-apps",
+      "title": "Designing Calm Interfaces for Complex AI Apps",
+      "excerpt": "Why transparency, clear citations, fast keyboard flows, and restraint matter more than flashy visual gimmicks in modern AI interfaces.",
+      "date": "2026-09-07",
+      "readTime": "5 min read",
+      "category": "Design",
+      "featured": false,
+      "sections": [
+        {
+          "heading": "Show the work, not just the magic",
+          "body": "When an AI tool surfaces which files it read, what step it is running, and why it reached an answer, users trust the result and recover faster when something looks off."
+        },
+        {
+          "heading": "Keyboard-first speed builds habit",
+          "body": "A crisp command palette, predictable focus states, and instant filtering make daily engineering tools feel effortless compared to nested modal trees."
+        }
+      ]
+    }
+  ]
+}

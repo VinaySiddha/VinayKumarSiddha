@@ -1,0 +1,73 @@
+{
+  "whyChooseMe": [
+    {
+      "index": "01",
+      "title": "Focus on working software",
+      "summary": "I care about shipping features that actually run reliably for users—handling error states, citations, logging, and response times along the way."
+    },
+    {
+      "index": "02",
+      "title": "Backend to frontend",
+      "summary": "I work across Python APIs, databases, vector search, React/Next.js UIs, and Docker deployments, so a feature stays consistent from end to end."
+    },
+    {
+      "index": "03",
+      "title": "Careful with quality",
+      "summary": "Type checks, tests, and clear data contracts keep small changes from breaking existing flows as a project grows."
+    },
+    {
+      "index": "04",
+      "title": "Easy to work with",
+      "summary": "Through internships and leading student tech teams, I've learned to write clear notes, share progress early, and ask questions when something is unclear."
+    }
+  ],
+  "process": [
+    {
+      "step": "01",
+      "phase": "Understand",
+      "detail": "Talk through the problem, who will use it, and what needs to ship first."
+    },
+    {
+      "step": "02",
+      "phase": "Plan",
+      "detail": "Sketch the data model, API routes, AI steps, and main screens before coding."
+    },
+    {
+      "step": "03",
+      "phase": "Build",
+      "detail": "Ship working slices early with tests and type safety so feedback happens fast."
+    },
+    {
+      "step": "04",
+      "phase": "Deploy",
+      "detail": "Launch cleanly, write short docs so others can follow along, and improve from real use."
+    }
+  ],
+  "faqs": [
+    {
+      "id": "faq-1",
+      "question": "What kind of roles are you looking for?",
+      "answer": "I'm looking for AI Engineer, Applied GenAI, or Full-Stack Software Engineer roles—internships or full-time—and practical project collaborations."
+    },
+    {
+      "id": "faq-2",
+      "question": "What tools do you use most?",
+      "answer": "Python, FastAPI, LangChain, CrewAI, OpenAI, Azure AI, and vector databases on the backend, along with React, Next.js, TypeScript, Tailwind CSS, PostgreSQL, MongoDB, Docker, AWS, and Azure."
+    },
+    {
+      "id": "faq-3",
+      "question": "How do you keep RAG answers accurate?",
+      "answer": "Chunking around document headings and tables instead of blind character limits, combining keyword search with vector search, reranking top matches, and showing the exact source passages behind an answer."
+    },
+    {
+      "id": "faq-4",
+      "question": "Do you handle both the API and the UI?",
+      "answer": "Yes. Projects like MLSC SVEC, AI Shopping Agent, and Intelligent Matchmaking System were built across database, backend, AI integration, UI, and deployment."
+    },
+    {
+      "id": "faq-5",
+      "question": "How can I reach you?",
+      "answer": "Email me directly from the contact section below, or copy my email in one click. Press ⌘K / Ctrl+K anytime to jump to projects, blog posts, or links."
+    }
+  ]
+}

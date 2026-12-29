@@ -1,0 +1,52 @@
+{
+  "docs": [
+    {
+      "id": "1",
+      "title": "How I structure RAG pipelines",
+      "category": "RAG",
+      "summary": "The basic flow I follow when building document question-answering apps so answers stay grounded in the source files.",
+      "items": [
+        "Keep headings, tables, and page numbers attached to each chunk.",
+        "Store embeddings alongside keyword search so exact terms are found too.",
+        "Rerank candidate chunks before passing a small set to the model.",
+        "Return source references and say when the context doesn't cover a question."
+      ]
+    },
+    {
+      "id": "2",
+      "title": "Keeping multi-agent code manageable",
+      "category": "Agents",
+      "summary": "Simple habits for CrewAI and LangChain projects so tool calls stay predictable and easy to debug.",
+      "items": [
+        "Give each agent one clear job and only the tools it needs.",
+        "Use typed JSON or Pydantic schemas between steps.",
+        "Set step limits and timeouts so loops can't run forever.",
+        "Log tool calls and pause before any external action."
+      ]
+    },
+    {
+      "id": "3",
+      "title": "Pre-launch checks for LLM features",
+      "category": "Backend",
+      "summary": "A short checklist before putting an AI-powered endpoint in front of real users.",
+      "items": [
+        "Test against a saved list of normal and tricky questions.",
+        "Track token usage and add basic rate limits per route.",
+        "Treat retrieved text as untrusted input.",
+        "Stream replies and handle timeouts with clear retry messages."
+      ]
+    },
+    {
+      "id": "4",
+      "title": "How I deploy web & API projects",
+      "category": "Cloud",
+      "summary": "My typical setup across Next.js frontends, FastAPI/Node APIs, Docker, and CI checks.",
+      "items": [
+        "Run TypeScript checks, tests, and linting before every merge.",
+        "Use multi-stage Docker images to keep containers small.",
+        "Keep dev, preview, and production env vars separate.",
+        "Use static exports where a server isn't needed."
+      ]
+    }
+  ]
+}
